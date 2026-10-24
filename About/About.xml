@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+	<name>Animals Move On</name>
+	<author>tk421storm</author>
+	<packageId>tk421storm.AnimalsMoveOn</packageId>
+	<supportedVersions>
+		<li>1.6</li>
+		<li>1.7</li>
+	</supportedVersions>
+	<description>In vanilla, wild animals wander off the map one at a time (at random, in the wrong season, or when starving), and the rest of their herd stays behind. With this mod, when a wild animal leaves, every animal of the same kind nearby goes with it. The animals that leave free up room for new wildlife to arrive.\n\nSettings: herd radius (default 12 cells), only follow when the map's wildlife is at the biome's limit (default off), message when a herd moves on.\n\nDev mode adds a "Move on" button to wild animals.</description>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+</ModMetaData>
