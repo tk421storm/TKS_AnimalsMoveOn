@@ -2,6 +2,8 @@
 <LanguageData>
 	<TKSAnimalsMoveOnRadius>Herd radius: {0} cells</TKSAnimalsMoveOnRadius>
 	<TKSAnimalsMoveOnRadiusToolTip>Wild animals of the same kind this close to the leaving animal, or to another animal already in its herd, leave with it.</TKSAnimalsMoveOnRadiusToolTip>
+	<TKSAnimalsMoveOnMinYears>Minimum time on map: {0} years</TKSAnimalsMoveOnMinYears>
+	<TKSAnimalsMoveOnMinYearsToolTip>A leaving animal only takes its herd along if it has been on this map at least this long. Animals that arrived more recently leave alone, as in vanilla. Animals already on the map when the mod is added start counting from then.</TKSAnimalsMoveOnMinYearsToolTip>
 	<TKSAnimalsMoveOnOnlyWhenFull>Only when wildlife is at the limit</TKSAnimalsMoveOnOnlyWhenFull>
 	<TKSAnimalsMoveOnOnlyWhenFullToolTip>Herds only follow a leaving animal when the map has as many wild animals as the biome allows. Otherwise the animal leaves alone, as in vanilla.</TKSAnimalsMoveOnOnlyWhenFullToolTip>
 	<TKSAnimalsMoveOnShowMessage>Show a message when a herd moves on</TKSAnimalsMoveOnShowMessage>

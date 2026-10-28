@@ -7,7 +7,7 @@
 		<li>1.6</li>
 		<li>1.7</li>
 	</supportedVersions>
-	<description>In vanilla, wild animals wander off the map one at a time (at random, in the wrong season, or when starving), and the rest of their herd stays behind. With this mod, when a wild animal leaves, every animal of the same kind nearby goes with it. The animals that leave free up room for new wildlife to arrive.\n\nSettings: herd radius (default 12 cells), only follow when the map's wildlife is at the biome's limit (default off), message when a herd moves on.\n\nDev mode adds a "Move on" button to wild animals.</description>
+	<description>In vanilla, wild animals wander off the map one at a time (at random, in the wrong season, or when starving), and the rest of their herd stays behind. With this mod, when a wild animal that has lived on the map for a long time (2 years by default) leaves, every animal of the same kind nearby goes with it, heading for the closest map edge. The animals that leave free up room for new wildlife to arrive.\n\nSettings: herd radius (default 12 cells), minimum time on map (default 2 years), only follow when the map's wildlife is at the biome's limit (default off), message when a herd moves on.\n\nDev mode adds a "Move on" button to wild animals.</description>
 	<modDependencies>
 		<li>
 			<packageId>brrainz.harmony</packageId>
